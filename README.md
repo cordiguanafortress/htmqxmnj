@@ -45,7 +45,7 @@ Windows overlay for **[Worst Class Ever](https://store.steampowered.com/app/5175
 |---|---|
 | **WCE Windows Tool (44 options)** | [voidtrainer](https://voidtrainer.com/worst-class-ever-cheat) |
 | **Game on Steam** | [Worst Class Ever — Steam](https://store.steampowered.com/app/5175310/) |
-| **Full Option List** | [See Gist →](#) |
+| **Full Option List** | [See Gist →](https://gist.github.com/tharinda2002/7ab71f36c4695e592b24084dfe2eeea9) |
 
 ---
 
